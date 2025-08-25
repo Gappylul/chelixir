@@ -1,0 +1,14 @@
+# Elixir build artifacts
+/_build
+/deps
+/cover
+
+# Phoenix assets
+/node_modules
+/priv/static/assets
+
+# IDE files
+*.swp
+*.swo
+.idea
+.vscode
